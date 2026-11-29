@@ -1,0 +1,12 @@
+round | old L1/L2/L3 steps/s (median) | new L1/L2/L3 steps/s (median) | ratio L1 L2 L3 | replay64 old->new /s | learn old->new /s
+1 | 78453/90117/88990 | 1565754/2106348/2004409 | 20.0x 23.4x 22.5x | 2067->160514 (78x) | 1235->1683 (1.36x)
+2 | 136120/149398/147948 | 1565238/2110514/2025192 | 11.5x 14.1x 13.7x | 4228->162187 (38x) | 1231->1690 (1.37x)
+3 | 135914/149339/147568 | 1560001/2102455/2005289 | 11.5x 14.1x 13.6x | 4097->158995 (39x) | 1223->1690 (1.38x)
+4 | 135083/149069/147545 | 1560950/2069084/1978121 | 11.6x 13.9x 13.4x | 4195->162744 (39x) | 1234->1694 (1.37x)
+5 | 135276/148183/147150 | 1555216/2112095/2024388 | 11.5x 14.3x 13.8x | 4194->159439 (38x) | 1227->1697 (1.38x)
+6 | 135535/148939/148254 | 1559070/2026315/1976759 | 11.5x 13.6x 13.3x | 4215->161634 (38x) | 1188->1704 (1.43x)
+
+Round 1 is an outlier: the OLD binary was in a slow phase (78k steps/s vs ~136k in rounds 2-6), which
+inflates its ratios. Quote rounds 2-6: env steps 11.5x / 14x / 13.5x (L1/L2/L3), replay sample(64)
+38-39x, sample+learn 1.37-1.43x. Old = step() incl. getState(); new = step() + observe(). Same machine,
+same minute, alternating runs. Training-update speedup is small because the MLP update dominates.

@@ -1,0 +1,3 @@
+ORIGINAL ckpt, original game, level 1: decisions 621 | max_a Q: mean 4145.1  median 3958.6  p99 7295.1  max 8062.1  min 2871.2 | frames 3711 reward -72 treasures 0
+ORIGINAL ckpt, original game, level 2: decisions 661 | max_a Q: mean 1391.1  median 1382.5  p99 1716.1  max 1824.1  min 1123.8 | frames 3967 reward 746 treasures 5
+ORIGINAL ckpt, original game, level 3: decisions 188 | max_a Q: mean 324.1  median 323.5  p99 466.3  max 509.7  min 87.5 | frames 1110 reward 1151 treasures 6

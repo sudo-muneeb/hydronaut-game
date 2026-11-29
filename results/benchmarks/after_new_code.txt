@@ -1,0 +1,13 @@
+sim_steps_per_s[L1] = median 766536.7  best 769355.1  worst 765384.8  (n=7)   [step + observe, random actions]
+sim_steps_per_s[L2] = median 1018413.8  best 1020183.2  worst 1010603.1  (n=7)   [step + observe, random actions]
+sim_steps_per_s[L3] = median 977089.5  best 981521.1  worst 964501.2  (n=7)   [step + observe, random actions]
+episodes_per_s[L1] = median 2767.1  best 2777.4  worst 2723.9  (n=7)   [random policy, 4-8 frame holds]
+episodes_per_s[L2] = median 2729.9  best 2738.5  worst 2722.3  (n=7)   [random policy, 4-8 frame holds]
+episodes_per_s[L3] = median 2251.5  best 2286.0  worst 2242.4  (n=7)   [random policy, 4-8 frame holds]
+replay_push_per_s = median 21132762.6  best 23202103.8  worst 11054318.9  (n=7)
+replay_sample64_per_s = median 114453.6  best 116713.1  worst 110188.7  (n=7)   [batch of 64 from a full 50k buffer; us each = 1e6 / rate]
+learn_updates_per_s = median 1705.3  best 1715.1  worst 804.4  (n=7)   [sample(64) + 1 DQN update, 1 thread]
+
+NOTE: this single invocation ran while the machine was in a slow phase (about half the throughput of
+the interleaved rounds below, same binary). Absolute numbers on this shared desktop drift by ~2x
+between minutes; only the interleaved old/new rounds in interleaved_ab.txt are comparable.

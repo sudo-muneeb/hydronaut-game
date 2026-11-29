@@ -1,0 +1,34 @@
+checkpoint: hydronaut_dqn_v2.pt (state schema 2)   native model: /tmp/hydronaut_eval_173548.bin
+episodes/config: 8  max frames/episode: 4000
+
+=== Level 1 | training hold 4-8 ===
+A. lockstep: 814 decisions, max|dQ| = 1.163e-04 (max|Q| 236.3), action mismatches = 0, outside float32 rounding bound = 0
+B. identical action sequence native vs torch: 8/8 | native vs native repeat: 8/8 (must be all)
+   mean frames  native 595.9 | torch 595.9   mean reward native -15.7 | torch -15.7   treasures native 0 | torch 0
+
+=== Level 1 | slow hold 15-60 ===
+A. lockstep: 139 decisions, max|dQ| = 7.629e-05 (max|Q| 210.6), action mismatches = 0, outside float32 rounding bound = 0
+B. identical action sequence native vs torch: 8/8 | native vs native repeat: 8/8 (must be all)
+   mean frames  native 610.8 | torch 610.8   mean reward native -15.6 | torch -15.6   treasures native 0 | torch 0
+
+=== Level 2 | training hold 4-8 ===
+A. lockstep: 3089 decisions, max|dQ| = 2.136e-04 (max|Q| 465.4), action mismatches = 0, outside float32 rounding bound = 0
+B. identical action sequence native vs torch: 8/8 | native vs native repeat: 8/8 (must be all)
+   mean frames  native 2335.8 | torch 2335.8   mean reward native 7242.9 | torch 7242.9   treasures native 290 | torch 290
+
+=== Level 2 | slow hold 15-60 ===
+A. lockstep: 204 decisions, max|dQ| = 2.594e-04 (max|Q| 439.4), action mismatches = 0, outside float32 rounding bound = 0
+B. identical action sequence native vs torch: 8/8 | native vs native repeat: 8/8 (must be all)
+   mean frames  native 937.2 | torch 937.2   mean reward native 1364.5 | torch 1364.5   treasures native 53 | torch 53
+
+=== Level 3 | training hold 4-8 ===
+A. lockstep: 526 decisions, max|dQ| = 2.594e-04 (max|Q| 460.4), action mismatches = 0, outside float32 rounding bound = 0
+B. identical action sequence native vs torch: 8/8 | native vs native repeat: 8/8 (must be all)
+   mean frames  native 393.6 | torch 393.6   mean reward native 846.1 | torch 846.1   treasures native 31 | torch 31
+
+=== Level 3 | slow hold 15-60 ===
+A. lockstep: 92 decisions, max|dQ| = 2.136e-04 (max|Q| 456.5), action mismatches = 0, outside float32 rounding bound = 0
+B. identical action sequence native vs torch: 8/8 | native vs native repeat: 8/8 (must be all)
+   mean frames  native 418.8 | torch 418.8   mean reward native 431.8 | torch 431.8   treasures native 13 | torch 13
+
+LOCKSTEP RESULT: PASS (0 action mismatches, all float32 Q-values within the rigorous rounding bound, deterministic repeats)

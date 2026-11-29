@@ -1,0 +1,15 @@
+evaluate_hydronaut: 50 episodes/level, master seed 31337, hold 4-8, max 8000 frames, state schema 2
+completion = reached the time limit alive.  survival = frames/60.
+
+policy    level  reward (mean±sd)  survival_s    frames  treasure   complete  deaths
+random    1          -22.2 ± 10.5        6.50       390      0.00         0%    100%
+heuristic 1           -7.1 ± 28.4       12.54       753      0.00         0%    100%
+dqn       1          -22.1 ± 13.8        8.11       487      0.00         0%    100%
+random    2         -72.1 ± 102.4        8.06       484      0.12         0%    100%
+heuristic 2       1425.1 ± 1253.0        9.79       587      6.88         0%    100%
+dqn       2       6067.2 ± 5442.2       32.42      1945     29.58         2%     98%
+random    3          -29.4 ± 98.8        8.12       487      0.20         0%    100%
+heuristic 3         920.9 ± 901.5        7.92       476      4.40         0%    100%
+dqn       3       1253.9 ± 1250.9        8.51       511      6.28         0%    100%
+
+CSV written to results/eval_final/eval_summary.csv and eval_episodes.csv

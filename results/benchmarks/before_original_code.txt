@@ -1,0 +1,5 @@
+OLD env level 1 steps/s: median 136262 best 138797 worst 135139 (n=7, step only, random actions)
+OLD env level 2 steps/s: median 151600 best 152257 worst 148611 (n=7, step only, random actions)
+OLD env level 3 steps/s: median 149915 best 150973 worst 146588 (n=7, step only, random actions)
+OLD replay sample(64)/s from 50k: median 3977.39 best 3995.55 worst 3776.89 (n=7) sink=448000
+OLD sample+learn(64) updates/s: median 1148.01 best 1163.7 worst 1094.73 (n=7)
